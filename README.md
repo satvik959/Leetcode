@@ -856,4 +856,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/satvik959/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/satvik959/Leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
