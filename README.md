@@ -872,5 +872,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/satvik959/Leetcode/tree/master/0176-second-highest-salary) |
 | [0178-rank-scores](https://github.com/satvik959/Leetcode/tree/master/0178-rank-scores) |
 | [0184-department-highest-salary](https://github.com/satvik959/Leetcode/tree/master/0184-department-highest-salary) |
+| [0511-game-play-analysis-i](https://github.com/satvik959/Leetcode/tree/master/0511-game-play-analysis-i) |
 | [1661-average-time-of-process-per-machine](https://github.com/satvik959/Leetcode/tree/master/1661-average-time-of-process-per-machine) |
 <!---LeetCode Topics End-->
