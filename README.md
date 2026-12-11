@@ -872,6 +872,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/satvik959/Leetcode/tree/master/0176-second-highest-salary) |
 | [0178-rank-scores](https://github.com/satvik959/Leetcode/tree/master/0178-rank-scores) |
 | [0184-department-highest-salary](https://github.com/satvik959/Leetcode/tree/master/0184-department-highest-salary) |
+| [0197-rising-temperature](https://github.com/satvik959/Leetcode/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/satvik959/Leetcode/tree/master/0511-game-play-analysis-i) |
 | [0595-big-countries](https://github.com/satvik959/Leetcode/tree/master/0595-big-countries) |
 | [1661-average-time-of-process-per-machine](https://github.com/satvik959/Leetcode/tree/master/1661-average-time-of-process-per-machine) |
