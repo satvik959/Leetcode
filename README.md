@@ -919,6 +919,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/satvik959/Leetcode/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1075-project-employees-i](https://github.com/satvik959/Leetcode/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/satvik959/Leetcode/tree/master/1148-article-views-i) |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/satvik959/Leetcode/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1661-average-time-of-process-per-machine](https://github.com/satvik959/Leetcode/tree/master/1661-average-time-of-process-per-machine) |
 ## Li Chao Tree
 |  |
